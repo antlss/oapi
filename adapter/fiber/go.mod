@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/antlss/oapi v0.1.0
-	github.com/gofiber/fiber/v2 v2.52.13
+	github.com/gofiber/fiber/v2 v2.52.14
 )
 
 require (
